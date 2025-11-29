@@ -1,0 +1,5 @@
+{
+  "name": "SecureTax Upload",
+  "description": "A secure portal for clients to upload tax documents and accountants to review them.",
+  "requestFramePermissions": []
+}
